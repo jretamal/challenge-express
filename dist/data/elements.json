@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Tony Stark",
+    "alias": "Iron Man",
+    "description": "Genius billionaire who built a powered armor suit to fight evil.",
+    "category": "hero"
+  },
+  {
+    "id": 2,
+    "name": "Steve Rogers",
+    "alias": "Captain America",
+    "description": "Recipient of the Super-Soldier serum, World War II hero, and leader of the Avengers.",
+    "category": "hero"
+  },
+  {
+    "id": 3,
+    "name": "Bruce Banner",
+    "alias": "Hulk",
+    "description": "Genius scientist who, because of exposure to gamma radiation, transforms into a monster.",
+    "category": "hero"
+  },
+  {
+    "id": 4,
+    "name": "Thor Odinson",
+    "alias": "Thor",
+    "description": "The God of Thunder, prince of Asgard, who wields the mystical hammer Mjolnir.",
+    "category": "hero"
+  },
+  {
+    "id": 5,
+    "name": "Natasha Romanoff",
+    "alias": "Black Widow",
+    "description": "Expert spy, athlete, and assassin, trained in the Red Room.",
+    "category": "hero"
+  }
+]
